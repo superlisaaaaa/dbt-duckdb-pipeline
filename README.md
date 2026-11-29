@@ -12,5 +12,7 @@ This project turns raw job-posting data into tested analytics models with dbt an
 | Data quality | Adds model descriptions and `unique` / `not_null` tests | [`schema.yml`](analytics/models/schema.yml) |
 | Automated builds | Runs `dbt build` on pushes to `main`, weekly, or manually | [GitHub Actions workflow](.github/workflows/dbt_build.yml) |
 | DuckDB warehouse | Stores the built analytics tables in a single database file | `data/prod.duckdb` |
+| Docs | Docs are generated wth dbt docs generate and published to GitHub Pages | https://superlisaaaaa.github.io/dbt-duckdb-pipeline/|
+
 
 ![Diagram of the dbt dag pipeline](analytics/img/dbt_dag.png)

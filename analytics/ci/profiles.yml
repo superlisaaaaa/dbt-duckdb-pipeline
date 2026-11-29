@@ -1,0 +1,10 @@
+# How dbt connects to the warehouse. CI can override DUCKDB_PATH; no passwords
+# are needed for DuckDB.
+analytics:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('DUCKDB_PATH', '../data/prod.duckdb') }}"
+      threads: 4
+ 
